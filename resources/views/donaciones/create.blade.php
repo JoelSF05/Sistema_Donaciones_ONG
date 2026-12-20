@@ -72,8 +72,8 @@
             <span class="eyebrow">Pago por Yape / Plin</span>
             <h2>Realiza tu aporte</h2>
             <div class="qr-placeholder">
-                @if (file_exists(public_path(config('rifas.qr_pago'))))
-                    <img src="{{ asset(config('rifas.qr_pago')) }}" alt="Código QR de pago">
+                @if (file_exists(public_path(config('app.qr_pago'))))
+                    <img src="{{ asset(config('app.qr_pago')) }}" alt="Código QR de pago">
                 @else
                     <span>Espacio reservado para el QR de pago</span>
                 @endif

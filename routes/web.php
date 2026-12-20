@@ -5,15 +5,9 @@ use App\Http\Controllers\AdminLoginController;
 use App\Http\Controllers\DonacionController;
 use App\Http\Controllers\DonativoController;
 use App\Http\Controllers\HomeController;
-use App\Http\Controllers\RifaCompraController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [HomeController::class, 'index'])->name('inicio');
-if (config('app.rifas_activas')) {
-    Route::get('/rifas', [RifaCompraController::class, 'create'])->name('rifas.create');
-    Route::post('/rifas', [RifaCompraController::class, 'store'])->name('rifas.store');
-    Route::get('/gracias', [RifaCompraController::class, 'gracias'])->name('rifas.gracias');
-}
 Route::get('/donar', [DonacionController::class, 'create'])->name('donaciones.create');
 Route::post('/donaciones', [DonacionController::class, 'store'])->name('donaciones.store');
 Route::get('/donacion-gracias', [DonacionController::class, 'gracias'])->name('donaciones.gracias');
@@ -43,19 +37,4 @@ Route::middleware('admin.auth')->group(function (): void {
         ->name('admin.donativos.aprobar');
     Route::post('/admin/donativos/{donativo}/rechazar', [AdminDashboardController::class, 'rechazarDonativo'])
         ->name('admin.donativos.rechazar');
-    if (config('app.rifas_activas')) {
-        Route::get('/admin/{rifa}/comprobante', [AdminDashboardController::class, 'comprobante'])
-            ->middleware('signed')
-            ->name('admin.rifas.comprobante');
-        Route::post('/admin/{rifa}/aprobar', [AdminDashboardController::class, 'aprobar'])
-            ->name('admin.rifas.aprobar');
-        Route::post('/admin/{rifa}/rechazar', [AdminDashboardController::class, 'rechazar'])
-            ->name('admin.rifas.rechazar');
-        Route::post('/admin/{rifa}/reenviar-correo', [AdminDashboardController::class, 'reenviarCorreo'])
-            ->name('admin.rifas.reenviar-correo');
-        Route::post('/admin/integridad/{rifa}/reenviar-correo', [AdminDashboardController::class, 'reenviarCorreoIntegridad'])
-            ->name('admin.rifas-integridad.reenviar-correo');
-        Route::post('/admin/anunciar-sorteo', [AdminDashboardController::class, 'anunciarSorteo'])
-            ->name('admin.rifas.anunciar-sorteo');
-    }
 });

@@ -1,11 +1,12 @@
 <?php
 
 return [
-    'name' => env('APP_NAME', 'Sistema de Rifas Uj Maya'),
+    'name' => env('APP_NAME', 'Sistema de Donaciones Uj Maya'),
     'env' => env('APP_ENV', 'production'),
     'debug' => (bool) env('APP_DEBUG', false),
     'url' => env('APP_URL', 'http://localhost'),
-    'rifas_activas' => env('MODULO_RIFAS_ACTIVO', false),
+    'logo_ujmaya' => env('LOGO_UJMAYA', 'images/logo-ujmaya.png'),
+    'qr_pago' => env('QR_PAGO', 'images/qr-pago.png'),
     'timezone' => 'America/Lima',
     'locale' => 'es',
     'fallback_locale' => 'en',

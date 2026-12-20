@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'Rifas solidarias | Uj Maya')</title>
+    <title>@yield('title', 'Donaciones solidarias | Uj Maya')</title>
     <link rel="icon" type="image/png" href="{{ asset('images/ujmaya-favi.png') }}">
     <link rel="stylesheet" href="{{ asset('css/app.css') }}?v={{ filemtime(public_path('css/app.css')) }}">
 </head>
@@ -16,8 +16,8 @@
             <div class="brand-row" aria-label="Uj Maya ONGD">
                 <div class="identity-lockup ujmaya-lockup" aria-label="Uj Maya ONGD">
                     <div class="brand brand-ujmaya">
-                        @if (file_exists(public_path(config('rifas.logo_ujmaya'))))
-                            <img src="{{ asset(config('rifas.logo_ujmaya')) }}" alt="Logo de Uj Maya">
+                        @if (file_exists(public_path(config('app.logo_ujmaya'))))
+                            <img src="{{ asset(config('app.logo_ujmaya')) }}" alt="Logo de Uj Maya">
                         @else
                             <span class="brand-placeholder">Uj Maya</span>
                         @endif

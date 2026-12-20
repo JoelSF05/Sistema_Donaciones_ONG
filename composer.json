@@ -1,8 +1,8 @@
 {
-    "name": "ujmaya/sistema-rifas",
+    "name": "ujmaya/sistema-donaciones",
     "type": "project",
-    "description": "Sistema de rifas solidarias para Uj Maya ONGD",
-    "keywords": ["laravel", "rifas"],
+    "description": "Sistema de donaciones solidarias para Uj Maya ONGD",
+    "keywords": ["laravel", "donaciones"],
     "license": "MIT",
     "require": {
         "php": "^8.2",
