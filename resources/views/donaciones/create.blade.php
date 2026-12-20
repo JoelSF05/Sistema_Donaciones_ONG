@@ -78,7 +78,7 @@
                     <span>Espacio reservado para el QR de pago</span>
                 @endif
             </div>
-            <p>Margarita Herrera</p>
+            <p>A nombre de Alexandra Ovalle</p>
             <div class="amount-box">
                 <span>Monto a donar</span>
                 <strong id="monto-donacion">S/ {{ number_format((float) old('monto', 5), 2) }}</strong>
