@@ -11,18 +11,18 @@
         <div class="event-details event-details-single">
             <div class="event-column-label">Nivel Nacional - Arequipa</div>
             <article class="event-date"><span>Fecha y Hora</span><strong>26-12-26 · 10:00 am</strong></article>
-            <article class="event-location"><span>Lugar</span><strong>Al costado de la comisaría de Simón Bolívar (Distrito de Bustamante y Rivero)</strong></article>
+            <article class="event-location"><span>Lugar</span><strong>Al costado de la comisaría de Simón Bolívar (Distrito
+                    de Bustamante y Rivero)</strong></article>
         </div>
     </section>
 
     @php
         $recuerdosChocolatada = [
             ['type' => 'image', 'src' => asset('images/chocolatada_19_dic.jpg'), 'alt' => 'Recuerdo 1 de la Chocolatada Navideña del 19 de diciembre'],
-            ['type' => 'image', 'src' => asset('images/chocolatada_19_dic-2.jpg'), 'alt' => 'Recuerdo 2 de la Chocolatada Navideña del 19 de diciembre'],
-            ['type' => 'image', 'src' => asset('images/chocolatada_19_dic-3.jpg'), 'alt' => 'Recuerdo 3 de la Chocolatada Navideña del 19 de diciembre'],
-            ['type' => 'image', 'src' => asset('images/chocolatada_19_dic-4.jpg'), 'alt' => 'Recuerdo 4 de la Chocolatada Navideña del 19 de diciembre'],
-            ['type' => 'image', 'src' => asset('images/chocolatada_19_dic-5.jpg'), 'alt' => 'Recuerdo 5 de la Chocolatada Navideña del 19 de diciembre'],
-            ['type' => 'image', 'src' => asset('images/chocolatada_19_dic-6.jpg'), 'alt' => 'Recuerdo 6 de la Chocolatada Navideña del 19 de diciembre'],
+            ['type' => 'image', 'src' => asset('images/chocolatada_19_dic-3.jpg'), 'alt' => 'Recuerdo 2 de la Chocolatada Navideña del 19 de diciembre'],
+            ['type' => 'image', 'src' => asset('images/chocolatada_19_dic-4.jpg'), 'alt' => 'Recuerdo 3 de la Chocolatada Navideña del 19 de diciembre'],
+            ['type' => 'image', 'src' => asset('images/chocolatada_19_dic-5.jpg'), 'alt' => 'Recuerdo 4 de la Chocolatada Navideña del 19 de diciembre'],
+            ['type' => 'image', 'src' => asset('images/chocolatada_19_dic-6.jpg'), 'alt' => 'Recuerdo 5 de la Chocolatada Navideña del 19 de diciembre'],
             ['type' => 'video', 'src' => asset('images/chocolatada_19_dic-video.mp4'), 'alt' => 'Video recuerdo de la Chocolatada Navideña del 19 de diciembre'],
         ];
     @endphp
@@ -48,24 +48,23 @@
                 </button>
                 <div class="carousel-dots" role="tablist" aria-label="Seleccionar recuerdo">
                     @foreach ($recuerdosChocolatada as $index => $item)
-                        <button
-                            type="button"
-                            class="carousel-dot {{ $index === 0 ? 'is-active' : '' }}"
-                            data-dot-index="{{ $index }}"
-                            aria-label="Ver recuerdo {{ $index + 1 }}"
-                            aria-pressed="{{ $index === 0 ? 'true' : 'false' }}"
-                        ></button>
+                        <button type="button" class="carousel-dot {{ $index === 0 ? 'is-active' : '' }}"
+                            data-dot-index="{{ $index }}" aria-label="Ver recuerdo {{ $index + 1 }}"
+                            aria-pressed="{{ $index === 0 ? 'true' : 'false' }}"></button>
                     @endforeach
                 </div>
             </div>
             <div class="past-event-info">
                 <span class="past-event-badge">Lima - Lima Provincias</span>
                 <p class="past-event-description">
-                    ¡Gracias de corazón por sus donaciones! El evento se realizó con mucho éxito y pudimos compartir momentos llenos de alegría, unión y sonrisas con los niños y niñas de la comunidad.
+                    ¡Gracias de corazón por sus donaciones! El evento se realizó con mucho éxito y pudimos compartir
+                    momentos llenos de alegría, unión y sonrisas con los niños y niñas de la comunidad.
                 </p>
                 <div class="past-event-meta">
-                    <div class="event-date event-date-green"><span>Fecha y Hora</span><strong>19-12-26 · 9:00 am</strong></div>
-                    <div class="event-location"><span>Lugar</span><strong>Rinconada Villasol, Jicamarca - Anexo 22</strong></div>
+                    <div class="event-date event-date-green"><span>Fecha y Hora</span><strong>19-12-26 · 9:00 am</strong>
+                    </div>
+                    <div class="event-location"><span>Lugar</span><strong>Rinconada Villasol, Jicamarca - Anexo 22</strong>
+                    </div>
                 </div>
             </div>
         </article>
@@ -74,12 +73,14 @@
     <dialog class="photo-lightbox-dialog" id="photo-lightbox" aria-label="Vista ampliada del recuerdo">
         <div class="photo-lightbox-content">
             <button type="button" class="photo-lightbox-close" id="lightbox-close" aria-label="Cerrar">&times;</button>
-            <button type="button" class="photo-lightbox-nav photo-lightbox-prev" id="lightbox-prev" aria-label="Anterior">&#8249;</button>
+            <button type="button" class="photo-lightbox-nav photo-lightbox-prev" id="lightbox-prev"
+                aria-label="Anterior">&#8249;</button>
             <div class="photo-lightbox-media">
                 <img id="photo-lightbox-img" src="" alt="" hidden>
                 <video id="photo-lightbox-video" src="" controls playsinline hidden></video>
             </div>
-            <button type="button" class="photo-lightbox-nav photo-lightbox-next" id="lightbox-next" aria-label="Siguiente">&#8250;</button>
+            <button type="button" class="photo-lightbox-nav photo-lightbox-next" id="lightbox-next"
+                aria-label="Siguiente">&#8250;</button>
         </div>
     </dialog>
 
